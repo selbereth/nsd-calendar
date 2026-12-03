@@ -8,20 +8,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:20261201-18u@nsd-calendar
-DTSTAMP:20261119T233201Z
-SEQUENCE:1
-DTSTART:20261202T033000Z
-DTEND:20261202T050000Z
-SUMMARY:18u Water Polo VMMS
-LOCATION:33.2046006\,-117.2373799
-DESCRIPTION:VMMS\n\nTue 1-Dec\n16u 6:00-7:30pm at VMMS\n18u 7:30-9:00pm at 
- VMMS\n\nSpreadsheet: https://docs.google.com/spreadsheets/d/1GuipSrA5YecQp
- op4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20261202-18u@nsd-calendar
 DTSTAMP:20261119T233201Z
 SEQUENCE:1
@@ -51,20 +37,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-18u@nsd-calendar
-DTSTAMP:20261119T233201Z
-SEQUENCE:1
-DTSTART:20261209T033000Z
-DTEND:20261209T050000Z
-SUMMARY:18u Water Polo VMMS
-LOCATION:33.2046006\,-117.2373799
-DESCRIPTION:VMMS\n\nTue 8-Dec\n16u 6:00-7:30pm at VMMS\n18u 7:30-9:00pm at 
- VMMS\n\nSpreadsheet: https://docs.google.com/spreadsheets/d/1GuipSrA5YecQp
- op4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20261211-18u@nsd-calendar
 DTSTAMP:20261119T233201Z
 SEQUENCE:1
@@ -80,29 +52,15 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
 END:VEVENT
 BEGIN:VEVENT
 UID:20261212-18u@nsd-calendar
-DTSTAMP:20261119T233201Z
-SEQUENCE:1
-DTSTART:20261212T160000Z
+DTSTAMP:20261203T155527Z
+SEQUENCE:2
+DTSTART:20261212T170000Z
 DTEND:20261212T180000Z
 SUMMARY:18u Water Polo WAC
 LOCATION:33.2055438\,-117.3175868
-DESCRIPTION:WAC\n\nSat 12-Dec\n16u 8:00-10:00am WAC Oside\n18u 8:00-10:00am
+DESCRIPTION:WAC\n\nSat 12-Dec\n16u 8:00-10:00am WAC Oside\n18u 9:00-10:00am
   WAC Oside\n14u 8:00-9:00am WAC Oside\n\nSpreadsheet: https://docs.google.
  com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20261215-18u@nsd-calendar
-DTSTAMP:20261119T233201Z
-SEQUENCE:1
-DTSTART:20261216T033000Z
-DTEND:20261216T050000Z
-SUMMARY:18u Water Polo VMMS
-LOCATION:33.2046006\,-117.2373799
-DESCRIPTION:VMMS\n\nTue 15-Dec\n16u 6:00-7:30pm at VMMS\n18u 7:30-9:00pm at
-  VMMS\n\nSpreadsheet: https://docs.google.com/spreadsheets/d/1GuipSrA5YecQ
- pop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
 URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
