@@ -743,16 +743,17 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
+DTSTAMP:20261215T105206Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
-SUMMARY:12u/14u/16u/18u Scrimmages
+SUMMARY:Warm-Up 9:00am
 LOCATION:33.8457608\,-117.9494694
-DESCRIPTION:Servite HS\n\nSat 19-Dec\nat SERVITE HS\, Anaheim\n12u/14u/16u/
- 18u Scrimmages\ntimes TBA\n\nSpreadsheet: https://docs.google.com/spreadsh
- eets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
+DESCRIPTION:Servite HS\n\nSat 19-Dec\nat SERVITE HS\, Anaheim\nWarm-Up 9:00
+ am\n12u 9:30am (small course)\n14u 9:30am (big course)\n16u 10:30am (big c
+ ourse)\n\nSpreadsheet: https://docs.google.com/spreadsheets/d/1GuipSrA5Yec
+ Qpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
 URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
