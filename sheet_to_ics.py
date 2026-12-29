@@ -30,8 +30,20 @@ _MON = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)"
 DATE_RE = re.compile(rf"^(?:(\d{{1,2}})\s*-\s*{_MON}|{_MON}\s+(\d{{1,2}}))$", re.I)
 WEEKDAY_RE = re.compile(r"^(mon|tue|wed|thu|fri|sat|sun)[a-z]*$", re.I)
 TITLE_RE = re.compile(r"\bcalendar\b", re.I)
-# One team or a list: "16u 6:00-7:30pm", "16u/18u 4:00-6:00pm", "16u & 18u Regional ..."
-TEAM_RE = re.compile(r"^(1[02468]u(?:\s*(?:/|&|,|and)\s*1[02468]u)*)\b\s*(.*)$", re.I)
+# One team or a list: "16u 6:00-7:30pm", "16u/18u 4:00-6:00pm", "16/18u 6:00-7:30pm",
+# "16u & 18u Regional ...". The "u" may sit on the last age only.
+TEAM_TOKEN = r"1[02468]u?"
+TEAM_RE = re.compile(
+    rf"^({TEAM_TOKEN}(?:\s*(?:/|&|,|and)\s*{TEAM_TOKEN})*)\b\s*(.*)$", re.I
+)
+# Ages named in a note: "16u", "16A", "16B", "16/18", "10u/12B/14B".
+SLASH_TEAMS_RE = re.compile(
+    r"(?<!\d)1[02468](?:u|[ab])?(?:\s*/\s*1[02468](?:u|[ab])?)+", re.I
+)
+MARKED_TEAM_RE = re.compile(r"(?<!\d)(1[02468])(?:u\b|[ab]\b)", re.I)
+ALL_TEAMS_RE = re.compile(
+    r"\ball teams\b|\ball of our teams\b|\beach team\b|\ball athletes\b", re.I
+)
 OFF_RE = re.compile(r"\boff\b", re.I)
 TIME_RE = re.compile(
     r"^(\d{1,2})(?::(\d{2}))?\s*(am|pm)?\s*-\s*(\d{1,2})(?::(\d{2}))?\s*(am|pm)\b\s*(.*)$", re.I
@@ -68,6 +80,73 @@ def fetch_csv(url=CSV_URL):
     if "<html" in text[:500].lower():
         raise RuntimeError("got an HTML page instead of CSV (sheet no longer link-viewable?)")
     return text
+
+
+def teams_in_label(label):
+    """Team ids in a practice prefix, in order: "16/18u" -> ["16u", "18u"]."""
+    found = []
+    for age in re.findall(r"1[02468]", label.lower()):
+        team = f"{age}u"
+        if team not in found:
+            found.append(team)
+    return found
+
+
+def teams_mentioned(text):
+    """Team ids named anywhere in note text. Empty when the text names no team."""
+    found = []
+
+    def add(age):
+        team = f"{age}u"
+        if team not in found:
+            found.append(team)
+
+    for m in SLASH_TEAMS_RE.finditer(text):
+        for age in re.findall(r"1[02468]", m.group(0)):
+            add(age)
+    for m in MARKED_TEAM_RE.finditer(text):
+        add(m.group(1))
+    return found
+
+
+def note_groups(notes):
+    """Split a day's notes into (audience, lines). Audience None means every team.
+
+    Detail lines with no team name stay with the day's only team group, so
+    "Crown City" plus "for 16B team" is a 16u note. A day that names several
+    team groups keeps each line on the teams that line names.
+    """
+    def scope(line):
+        if ALL_TEAMS_RE.search(line):
+            return None
+        teams = teams_mentioned(line)
+        return tuple(teams) if teams else "detail"
+
+    scopes = [scope(ln) for ln in notes]
+    team_scopes = {s for s in scopes if s not in (None, "detail")}
+    says_all = any(ALL_TEAMS_RE.search(ln) for ln in notes)
+    if not team_scopes or (len(team_scopes) == 1 and not says_all):
+        audience = None if not team_scopes else list(next(iter(team_scopes)))
+        return [(audience, notes)]
+
+    groups = []
+    for ln, sc in zip(notes, scopes):
+        audience = None if sc in (None, "detail") else list(sc)
+        if groups and groups[-1][0] == audience:
+            groups[-1][1].append(ln)
+        else:
+            groups.append([audience, [ln]])
+    return [(aud, lines) for aud, lines in groups]
+
+
+def on_feed(event, team):
+    """Whether a team feed (or the all feed, when team is None) includes this event."""
+    if team is None:
+        return True
+    if event["team"] is not None:
+        return event["team"] == team
+    audience = event.get("teams")
+    return audience is None or team in audience
 
 
 def find_location(line):
@@ -204,7 +283,7 @@ def build_events(days):
                     continue
                 (sh, sm), (eh, em) = parse_time(time_m)
                 loc = find_location(time_m.group(7)) or day_loc
-                for team in re.findall(r"1[02468]u", tm.group(1).lower()):
+                for team in teams_in_label(tm.group(1)):
                     events.append({
                         "uid": f"{d:%Y%m%d}-{team}@nsd-calendar",
                         "team": team,
@@ -217,13 +296,15 @@ def build_events(days):
                     })
             elif not is_location_only(ln):
                 notes.append(ln)
-        if notes:
-            title = notes[0]
+        for n, (audience, group) in enumerate(note_groups(notes) if notes else []):
+            title = group[0]
             if re.fullmatch(r"cancell?ed!?", title, re.I):
                 title = "Practice CANCELED"
+            uid = f"{d:%Y%m%d}-note@nsd-calendar" if n == 0 else f"{d:%Y%m%d}-note-{n + 1}@nsd-calendar"
             events.append({
-                "uid": f"{d:%Y%m%d}-note@nsd-calendar",
+                "uid": uid,
                 "team": None,
+                "teams": audience,
                 "summary": title[:120],
                 "all_day": d,
                 "all_day_end": d + timedelta(days=2 if spans_sunday else 1),
@@ -358,7 +439,7 @@ def main():
         sys.exit(f"refusing to publish: {new_total} events vs {old_total} before (more than halved)")
 
     for fname, (team, name) in feeds.items():
-        subset = [e for e in events if team is None or e["team"] in (team, None)]
+        subset = [e for e in events if on_feed(e, team)]
         previous = read_stamps(out / fname)
         keep = kept_uids(previous, first_day)
         (out / fname).write_bytes(to_ics(subset, name, previous, keep=keep).encode("utf-8"))

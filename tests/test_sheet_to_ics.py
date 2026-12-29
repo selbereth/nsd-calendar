@@ -94,6 +94,62 @@ class Parse(unittest.TestCase):
         self.assertEqual(days[0]["lines"], ["Note"])
         self.assertTrue(all(not d["lines"] for d in days[1:]))
 
+    def test_shared_age_without_first_u_makes_both_practices(self):
+        csv_text = ("Cal 2027\n4-Jan,5-Jan,6-Jan,7-Jan,8-Jan,9-Jan,10-Jan\n"
+                    ',NO SCHOOL,,,,"FUTURES 16A Boys, Location TBA",\n'
+                    ",16/18u 6:00-7:30pm at VMMS,,,,,\n")
+        by_uid = {e["uid"]: e for e in s.build_events(s.parse_grid(csv_text))}
+        for team in ("16u", "18u"):
+            e = by_uid[f"20270105-{team}@nsd-calendar"]
+            self.assertEqual((e["start"].hour, e["end"].hour, e["summary"]),
+                             (18, 19, f"{team} Water Polo VMMS"))
+        self.assertEqual(by_uid["20270105-note@nsd-calendar"]["summary"], "NO SCHOOL")
+        self.assertEqual(by_uid["20270109-note@nsd-calendar"]["teams"], ["16u"])
+
+    def test_team_feeds_keep_only_that_team_notes(self):
+        csv_text = ("Cal 2027\n4-Jan,5-Jan,6-Jan,7-Jan,8-Jan,9-Jan,10-Jan\n"
+                    "NO SCHOOL,16/18u 6:00-7:30pm at VMMS,,,FUTURES 16A Boys,Scrimmage Date ALL Teams,\n"
+                    ",,,,,,\n"
+                    "11-Jan,12-Jan,13-Jan,14-Jan,15-Jan,16-Jan,17-Jan\n"
+                    ",,,,,FUTURES 18u Boys,14A at FUTURES at TBA\n"
+                    ",,,,,12A at FUTURES at TBA,\n"
+                    "18-Jan,19-Jan,20-Jan,21-Jan,22-Jan,23-Jan,24-Jan\n"
+                    ",,,,,Crown City Invitational,\n"
+                    ",,,,,for 16B team,\n")
+        # main() publishes only when the sheet has at least 14 days and 10 practices.
+        csv_text += ("25-Jan,26-Jan,27-Jan,28-Jan,29-Jan,30-Jan,31-Jan\n"
+                     + ",".join(["10u 6:00-7:00pm at VMMS"] * 5 + ["", ""]) + "\n"
+                     + ",".join(["12u 6:00-7:30pm at VMMS"] * 5 + ["", ""]) + "\n")
+
+        def summaries(path):
+            text = path.read_bytes().decode("utf-8").replace("\r\n ", "")
+            return [ln[8:] for ln in text.split("\r\n") if ln.startswith("SUMMARY:")]
+
+        with tempfile.TemporaryDirectory() as d:
+            csv_path = Path(d) / "sheet.csv"
+            csv_path.write_text(csv_text, encoding="utf-8")
+            with mock.patch.object(sys, "argv", ["x", "--csv", str(csv_path), "--out", d]):
+                s.main()
+            feed14 = summaries(Path(d) / "nsd-14u.ics")
+            feed16 = summaries(Path(d) / "nsd-16u.ics")
+            feed18 = summaries(Path(d) / "nsd-18u.ics")
+            feed12 = summaries(Path(d) / "nsd-12u.ics")
+        self.assertIn("NO SCHOOL", feed14)
+        self.assertIn("Scrimmage Date ALL Teams", feed14)
+        self.assertIn("14A at FUTURES at TBA", feed14)
+        self.assertNotIn("16/18u 6:00-7:30pm at VMMS", feed14)
+        self.assertFalse(any("16u Water Polo" in s or "18u Water Polo" in s for s in feed14))
+        self.assertNotIn("FUTURES 16A Boys", feed14)
+        self.assertNotIn("FUTURES 18u Boys", feed14)
+        self.assertNotIn("Crown City Invitational", feed14)
+        self.assertIn("16u Water Polo VMMS", feed16)
+        self.assertIn("FUTURES 16A Boys", feed16)
+        self.assertIn("Crown City Invitational", feed16)
+        self.assertIn("18u Water Polo VMMS", feed18)
+        self.assertIn("FUTURES 18u Boys", feed18)
+        self.assertIn("12A at FUTURES at TBA", feed12)
+        self.assertNotIn("FUTURES 18u Boys", feed12)
+
     def test_16u_18u_and_team_lists(self):
         csv_text = ("Cal 2027\n31-May,1-Jun,2-Jun,3-Jun,4-Jun,5-Jun,6-Jun\n"
                     "10u/12u/14u are OFF this week,16u 6:00-7:30pm at VMMS,,,,,16u & 18u Regional Junior\n"
