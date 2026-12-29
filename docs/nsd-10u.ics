@@ -899,22 +899,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270108-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-7:30pm at VMMS
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Fri 8-Jan\n16/18u 6:00-7:30pm at VMMS\n\nSpreadsheet: https://d
- ocs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0
- /edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20270111-10u@nsd-calendar
 DTSTAMP:20261119T233201Z
 SEQUENCE:1
@@ -925,22 +909,6 @@ LOCATION:33.2046006\,-117.2373799
 DESCRIPTION:VMMS\n\nMon 11-Jan\n10u 6:00-7:00pm at VMMS\n12u 6:00-7:30pm at
   VMMS\n14u 7:00-8:30pm at VMMS\n\nSpreadsheet: https://docs.google.com/spr
  eadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270112-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-7:30pm at VMMS
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Tue 12-Jan\n16/18u 6:00-7:30pm at VMMS\n\nSpreadsheet: https://
- docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl
- 0/edit?gid=0
 URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
@@ -960,23 +928,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270113-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-8:00pm at WAC
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Wed 13-Jan\n10u 6:00-7:00pm at VMMS\n12u 6:00-7:30pm at VMMS\n1
- 4u 7:00-8:30pm at VMMS\n16/18u 6:00-8:00pm at WAC\n\nSpreadsheet: https://
- docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl
- 0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20270114-10u@nsd-calendar
 DTSTAMP:20261119T233201Z
 SEQUENCE:1
@@ -987,38 +938,6 @@ LOCATION:33.2046006\,-117.2373799
 DESCRIPTION:VMMS\n\nThu 14-Jan\n10u 6:00-7:00pm at VMMS\n12u 6:00-7:30pm at
   VMMS\n14u 7:00-8:30pm at VMMS\n\nSpreadsheet: https://docs.google.com/spr
  eadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270115-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-7:30pm at VMMS
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Fri 15-Jan\n16/18u 6:00-7:30pm at VMMS\n\nSpreadsheet: https://
- docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl
- 0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270116-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-TRANSP:TRANSPARENT
-SUMMARY:FUTURES 16A Boys\, Location TBA
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 16-Jan\nFUTURES 16A Boys\, Location TBA\n\nSpreadsheet: htt
- ps://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qv
- ewhLl0/edit?gid=0
 URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
@@ -1039,22 +958,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270119-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-7:30pm at VMMS
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Tue 19-Jan\n16/18u 6:00-7:30pm at VMMS\n\nSpreadsheet: https://
- docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl
- 0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20270120-10u@nsd-calendar
 DTSTAMP:20261217T182853Z
 SEQUENCE:2
@@ -1066,23 +969,6 @@ DESCRIPTION:VMMS\n\nWed 20-Jan\n10u 6:00-7:00pm at VMMS\n12u 6:00-7:30pm at
   VMMS\n14u 7:00-8:30pm at VMMS\n16/18u 7:30-9:00pm at VMMS\n\nSpreadsheet:
   https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDy
  q6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270120-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 7:30-9:00pm at VMMS
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Wed 20-Jan\n10u 6:00-7:00pm at VMMS\n12u 6:00-7:30pm at VMMS\n1
- 4u 7:00-8:30pm at VMMS\n16/18u 7:30-9:00pm at VMMS\n\nSpreadsheet: https:/
- /docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhL
- l0/edit?gid=0
 URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
@@ -1101,45 +987,13 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270122-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-8:00pm at WAC
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Fri 22-Jan\n16/18u 6:00-8:00pm at WAC\n\nSpreadsheet: https://d
- ocs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0
- /edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270123-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-TRANSP:TRANSPARENT
-SUMMARY:FUTURES 18u Boys\, Location TBA
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 23-Jan\nFUTURES 18u Boys\, Location TBA\n12A at FUTURES at 
- TBA\nSPA League 16B (&16A)\n\nSpreadsheet: https://docs.google.com/spreads
- heets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270124-note@nsd-calendar
-DTSTAMP:20261119T224025Z
+UID:20270124-note-2@nsd-calendar
+DTSTAMP:20261229T221224Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
-SUMMARY:14A at FUTURES at TBA
+SUMMARY:SPA League 10u/12B/14B
 LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
  pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
 DESCRIPTION:Sun 24-Jan\n14A at FUTURES at TBA\nSPA League 10u/12B/14B\n\nSp
@@ -1163,22 +1017,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270126-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-7:30pm at VMMS
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Tue 26-Jan\n16/18u 6:00-7:30pm at VMMS\n\nSpreadsheet: https://
- docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl
- 0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20270127-10u@nsd-calendar
 DTSTAMP:20261217T182853Z
 SEQUENCE:2
@@ -1190,23 +1028,6 @@ DESCRIPTION:VMMS\n\nWed 27-Jan\n10u 6:00-7:00pm at VMMS\n12u 6:00-7:30pm at
   VMMS\n14u 7:00-8:30pm at VMMS\n16/18u 6:00-8:00pm at WAC\n\nSpreadsheet: 
  https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq
  6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270127-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-8:00pm at WAC
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Wed 27-Jan\n10u 6:00-7:00pm at VMMS\n12u 6:00-7:30pm at VMMS\n1
- 4u 7:00-8:30pm at VMMS\n16/18u 6:00-8:00pm at WAC\n\nSpreadsheet: https://
- docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl
- 0/edit?gid=0
 URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
@@ -1255,22 +1076,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270202-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-7:30pm at VMMS
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Tue 2-Feb\n16/18u 6:00-7:30pm at VMMS\n\nSpreadsheet: https://d
- ocs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0
- /edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20270203-10u@nsd-calendar
 DTSTAMP:20261217T182853Z
 SEQUENCE:2
@@ -1286,23 +1091,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270203-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-8:00pm atWAC??
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Wed 3-Feb\n10u 6:00-7:00pm at VMMS\n12u 6:00-7:30pm at VMMS\n14
- u 7:00-8:30pm at VMMS\n16/18u 6:00-8:00pm atWAC??\n\nSpreadsheet: https://
- docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl
- 0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20270204-10u@nsd-calendar
 DTSTAMP:20261119T233201Z
 SEQUENCE:1
@@ -1313,22 +1101,6 @@ LOCATION:33.2046006\,-117.2373799
 DESCRIPTION:VMMS\n\nThu 4-Feb\n10u 6:00-7:00pm at VMMS\n12u 6:00-7:30pm at 
  VMMS\n14u 7:00-8:30pm at VMMS\n\nSpreadsheet: https://docs.google.com/spre
  adsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270205-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-7:30pm at VMMS
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Fri 5-Feb\n16/18u 6:00-7:30pm at VMMS\n\nSpreadsheet: https://d
- ocs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0
- /edit?gid=0
 URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
@@ -1380,22 +1152,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270209-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-7:30pm at VMMS
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Tue 9-Feb\n16/18u 6:00-7:30pm at VMMS\n\nSpreadsheet: https://d
- ocs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0
- /edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20270210-10u@nsd-calendar
 DTSTAMP:20261217T182853Z
 SEQUENCE:2
@@ -1411,23 +1167,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270210-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-8:00pm atWAC??
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Wed 10-Feb\n10u 6:00-7:00pm at VMMS\n12u 6:00-7:30pm at VMMS\n1
- 4u 7:00-8:30pm at VMMS\n16/18u 6:00-8:00pm atWAC??\n\nSpreadsheet: https:/
- /docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhL
- l0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20270211-10u@nsd-calendar
 DTSTAMP:20261119T233201Z
 SEQUENCE:1
@@ -1438,22 +1177,6 @@ LOCATION:33.2046006\,-117.2373799
 DESCRIPTION:VMMS\n\nThu 11-Feb\n10u 6:00-7:00pm at VMMS\n12u 6:00-7:30pm at
   VMMS\n14u 7:00-8:30pm at VMMS\n\nSpreadsheet: https://docs.google.com/spr
  eadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270212-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-7:30pm at VMMS
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Fri 12-Feb\n16/18u 6:00-7:30pm at VMMS\n\nSpreadsheet: https://
- docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl
- 0/edit?gid=0
 URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
@@ -1582,38 +1305,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270220-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-TRANSP:TRANSPARENT
-SUMMARY:FUTURES 16A Boys\, Location TBA
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 20-Feb\nFUTURES 16A Boys\, Location TBA\n12A at FUTURES at 
- TBA\n\nSpreadsheet: https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpo
- p4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270221-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
-TRANSP:TRANSPARENT
-SUMMARY:14A at FUTURES at TBA
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sun 21-Feb\n14A at FUTURES at TBA\n\nSpreadsheet: https://docs.
- google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edi
- t?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20270222-10u@nsd-calendar
 DTSTAMP:20261119T233201Z
 SEQUENCE:1
@@ -1624,22 +1315,6 @@ LOCATION:33.2046006\,-117.2373799
 DESCRIPTION:VMMS\n\nMon 22-Feb\n10u 6:00-7:00pm at VMMS\n12u 6:00-7:30pm at
   VMMS\n14u 7:00-8:30pm at VMMS\n\nSpreadsheet: https://docs.google.com/spr
  eadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270223-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-7:30pm at VMMS
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Tue 23-Feb\n16/18u 6:00-7:30pm at VMMS\n\nSpreadsheet: https://
- docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl
- 0/edit?gid=0
 URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
@@ -1659,23 +1334,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270224-note@nsd-calendar
-DTSTAMP:20261217T182853Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-TRANSP:TRANSPARENT
-SUMMARY:16/18u 6:00-8:00pm atWAC??
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Wed 24-Feb\n10u 6:00-7:00pm at VMMS\n12u 6:00-7:30pm at VMMS\n1
- 4u 7:00-8:30pm at VMMS\n16/18u 6:00-8:00pm atWAC??\n\nSpreadsheet: https:/
- /docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhL
- l0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20270225-10u@nsd-calendar
 DTSTAMP:20261217T182853Z
 SEQUENCE:2
@@ -1690,30 +1348,13 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270227-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
-TRANSP:TRANSPARENT
-SUMMARY:FUTURES 18u Boys\, Location TBA
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 27-Feb\nFUTURES 18u Boys\, Location TBA\n14A at FUTURES at 
- TBA\n12A at FUTURES at TBA\nSPA League 16B\n\nSpreadsheet: https://docs.go
- ogle.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?
- gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270228-note@nsd-calendar
-DTSTAMP:20261119T224025Z
+UID:20270228-note-3@nsd-calendar
+DTSTAMP:20261229T221224Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
-SUMMARY:14A at FUTURES at TBA
+SUMMARY:SPA League 10u/12B/14B
 LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
  pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
 DESCRIPTION:Sun 28-Feb\n14A at FUTURES at TBA\n12A at FUTURES at TBA\nSPA L
@@ -1739,22 +1380,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270313-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
-TRANSP:TRANSPARENT
-SUMMARY:FUTURES 16A Boys\, Location TBA
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 13-Mar\nFUTURES 16A Boys\, Location TBA\nSPA League 16B\n\n
- Spreadsheet: https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkV
- YEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20270314-note@nsd-calendar
 DTSTAMP:20261119T224025Z
 SEQUENCE:0
@@ -1771,29 +1396,13 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270320-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270320
-DTEND;VALUE=DATE:20270321
-TRANSP:TRANSPARENT
-SUMMARY:12A at FUTURES at TBA
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 20-Mar\n12A at FUTURES at TBA\nSPA League 16B (&16A\,18u)\n
- \nSpreadsheet: https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqk
- kVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270321-note@nsd-calendar
-DTSTAMP:20261119T224025Z
+UID:20270321-note-2@nsd-calendar
+DTSTAMP:20261229T221224Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
-SUMMARY:14A at FUTURES at TBA
+SUMMARY:SPA League 10u/12B/14B
 LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
  pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
 DESCRIPTION:Sun 21-Mar\n14A at FUTURES at TBA\nSPA League 10u/12B/14B\n\nSp
@@ -1883,22 +1492,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270403-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270404
-TRANSP:TRANSPARENT
-SUMMARY:FUTURES 18u Boys\, Location TBA
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 3-Apr\nFUTURES 18u Boys\, Location TBA\n\nSpreadsheet: http
- s://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qve
- whLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20270405-note@nsd-calendar
 DTSTAMP:20261119T224025Z
 SEQUENCE:0
@@ -1979,22 +1572,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270410-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270410
-DTEND;VALUE=DATE:20270411
-TRANSP:TRANSPARENT
-SUMMARY:FUTURES 16A Boys\, Location TBA
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 10-Apr\nFUTURES 16A Boys\, Location TBA\nSPA League 16B\n\n
- Spreadsheet: https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkV
- YEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20270411-note@nsd-calendar
 DTSTAMP:20261119T224025Z
 SEQUENCE:0
@@ -2007,38 +1584,6 @@ LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
 DESCRIPTION:Sun 11-Apr\nSPA League 10u/12B/14B\nSPA League 12A & 14A\n\nSpr
  eadsheet: https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEV
  dJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270417-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270418
-TRANSP:TRANSPARENT
-SUMMARY:FUTURES 18u Boys\, Location TBA
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 17-Apr\nFUTURES 18u Boys\, Location TBA\n\nSpreadsheet: htt
- ps://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qv
- ewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270424-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270424
-DTEND;VALUE=DATE:20270425
-TRANSP:TRANSPARENT
-SUMMARY:SPA League 16B (&16A)
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 24-Apr\nSPA League 16B (&16A)\n\nSpreadsheet: https://docs.
- google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edi
- t?gid=0
 URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
@@ -2076,22 +1621,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270508-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270508
-DTEND;VALUE=DATE:20270509
-TRANSP:TRANSPARENT
-SUMMARY:San Diego County Cup 16B & 16A
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 8-May\nSan Diego County Cup 16B & 16A\n14A at FUTURES at TB
- A\n12A at FUTURES at TBA\n\nSpreadsheet: https://docs.google.com/spreadshe
- ets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20270509-note@nsd-calendar
 DTSTAMP:20261119T224025Z
 SEQUENCE:0
@@ -2103,38 +1632,6 @@ LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
  pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
 DESCRIPTION:Sun 9-May\n*Mother's day\n\nSpreadsheet: https://docs.google.co
  m/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270515-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270515
-DTEND;VALUE=DATE:20270516
-TRANSP:TRANSPARENT
-SUMMARY:SoCal Invitational 18u Boys in Orange County
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 15-May\nSoCal Invitational 18u Boys in Orange County\nFUTUR
- ES 16A Boys\, Location TBA\n\nSpreadsheet: https://docs.google.com/spreads
- heets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270522-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270523
-TRANSP:TRANSPARENT
-SUMMARY:Crown City Invitational
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 22-May\nCrown City Invitational\nin Coronado\nfor 16B team\
- n\nSpreadsheet: https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lq
- kkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
 URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
@@ -2220,118 +1717,6 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270606-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270606
-DTEND;VALUE=DATE:20270607
-TRANSP:TRANSPARENT
-SUMMARY:16u & 18u Regional Junior
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sun 6-Jun\n16u & 18u Regional Junior\nOlympics coming up next w
- k:\nJune 7-13\, more info TBD\n\nSpreadsheet: https://docs.google.com/spre
- adsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270607-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270607
-DTEND;VALUE=DATE:20270608
-TRANSP:TRANSPARENT
-SUMMARY:possible 16/18 RJO date
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Mon 7-Jun\npossible 16/18 RJO date\n\nSpreadsheet: https://docs
- .google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/ed
- it?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270608-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270608
-DTEND;VALUE=DATE:20270609
-TRANSP:TRANSPARENT
-SUMMARY:possible 16/18 RJO date
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Tue 8-Jun\npossible 16/18 RJO date\n\nSpreadsheet: https://docs
- .google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/ed
- it?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270609-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270610
-TRANSP:TRANSPARENT
-SUMMARY:possible 16/18 RJO date
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Wed 9-Jun\npossible 16/18 RJO date\n\nSpreadsheet: https://docs
- .google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/ed
- it?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270610-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270610
-DTEND;VALUE=DATE:20270611
-TRANSP:TRANSPARENT
-SUMMARY:possible 16/18 RJO date
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Thu 10-Jun\npossible 16/18 RJO date\n\nSpreadsheet: https://doc
- s.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/e
- dit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270612-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270612
-DTEND;VALUE=DATE:20270613
-TRANSP:TRANSPARENT
-SUMMARY:16u/18u Regional Junior Olympics in San Diego County
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 12-Jun\n16u/18u Regional Junior Olympics in San Diego Count
- y\n\nSpreadsheet: https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4
- lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270626-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270626
-DTEND;VALUE=DATE:20270627
-TRANSP:TRANSPARENT
-SUMMARY:FUTURES Superfinals in San Jose (NorCal) 12A\,14A\,16A\,18u
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 26-Jun\nFUTURES Superfinals in San Jose (NorCal) 12A\,14A\,
- 16A\,18u\n\nSpreadsheet: https://docs.google.com/spreadsheets/d/1GuipSrA5Y
- ecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
 UID:20270704-note@nsd-calendar
 DTSTAMP:20261119T224025Z
 SEQUENCE:0
@@ -2347,13 +1732,13 @@ URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
 BEGIN:VEVENT
-UID:20270710-note@nsd-calendar
-DTSTAMP:20261119T224025Z
+UID:20270710-note-2@nsd-calendar
+DTSTAMP:20261229T221224Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 TRANSP:TRANSPARENT
-SUMMARY:Quicksilver Cup in Los Angeles/Orange County (12A & 16A?)
+SUMMARY:Hale Summer Championships Tournament (All teams)
 LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
  pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
 DESCRIPTION:Sat 10-Jul\nQuicksilver Cup in Los Angeles/Orange County (12A &
@@ -2376,38 +1761,6 @@ LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
 DESCRIPTION:Fri 16-Jul\nrest day before JO's\n\nSpreadsheet: https://docs.g
  oogle.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit
  ?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270717-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270717
-DTEND;VALUE=DATE:20270718
-TRANSP:TRANSPARENT
-SUMMARY:National Junior Olympics in Orange County\, CA
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Sat 17-Jul\nNational Junior Olympics in Orange County\, CA\n(12
- u/14u/16u/18u Boys)\n\nSpreadsheet: https://docs.google.com/spreadsheets/d
- /1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
- Dyq6qvewhLl0/edit?gid=0
-END:VEVENT
-BEGIN:VEVENT
-UID:20270719-note@nsd-calendar
-DTSTAMP:20261119T224025Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270719
-DTEND;VALUE=DATE:20270720
-TRANSP:TRANSPARENT
-SUMMARY:National Junior Olympics in Orange County\, CA
-LOCATION:Check the spreadsheet: https://docs.google.com/spreadsheets/d/1Gui
- pSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
-DESCRIPTION:Mon 19-Jul\nNational Junior Olympics in Orange County\, CA\n(12
- u/14u/16u/18u Boys)\n\nSpreadsheet: https://docs.google.com/spreadsheets/d
- /1GuipSrA5YecQpop4lqkkVYEVdJee-1ZDyq6qvewhLl0/edit?gid=0
 URL:https://docs.google.com/spreadsheets/d/1GuipSrA5YecQpop4lqkkVYEVdJee-1Z
  Dyq6qvewhLl0/edit?gid=0
 END:VEVENT
